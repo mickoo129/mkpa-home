@@ -1,0 +1,5 @@
+# 顧問自用入口：唔俾搜尋器收錄（2026-12 用家決定，各工具頁尾已經唔再連嚟呢度）
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

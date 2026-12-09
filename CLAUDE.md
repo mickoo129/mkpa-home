@@ -41,6 +41,7 @@ MKPA 工具之一。呢個 repo 只放呢一個工具，獨立部署去 Netlify�
 - `show: false` 嘅工具（例如顧問自用嘅 ci-promotion）唔會顯示。
 - 用色：冇分頁；分組（保險及醫療、理財及強積金、政府福利及房屋）嘅色點用 `tools.json` `groups` 入面嘅 `cat`。
 - 冇「分享呢個方案」（冇客人設定）。
+- **顧問自用入口，唔俾搜尋器收錄**（2026 年 12 月用家決定）：`<meta name="robots">` 同 `netlify.toml` 嘅 `X-Robots-Tag` 都係 noindex，唔好刪。各工具頁尾已經唔再有連結連嚟呢度，用家自己用書籤開。
 
 ## 數據來源
 
